@@ -1,0 +1,315 @@
+body {
+    background-color: #0F0F12;
+    margin: 0;
+    padding: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* estilos de las etiquetas predefinidas */
+h1 {
+    font-size: 89px;
+    font-weight: bold;
+    font-family: system-ui;
+    color: white;
+}
+
+h2 {
+    font-size: 25px;
+    font-weight: bold;
+    font-family: system-ui;
+    color: white;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: system-ui;
+    color: white;
+}
+
+p {
+    font-size: 16px;
+    font-weight: bold;
+    font-family: system-ui;
+    color: #868D99;
+}
+
+/* fin de los estilos de las etiquetas predefinidas */
+/* body {
+    background-color: aqua;
+} */
+
+/* los contenedores */
+.headerContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 5%;
+}
+
+.navList {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navList a {
+    font-size: 20px;
+    font-family: system-ui;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.ContainerNavBotton {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.mainContainer {
+    padding: 24px 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* height: 100vh; */
+}
+
+.sectionCastings {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.sectionCallToAction {
+    background-color: #18181B;
+    padding: 24px 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footerContainer {
+    background-color: #09090B;
+    padding: 24px 10%;
+}
+
+.footerContent {
+    margin-bottom: 20px;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    align-content: center;
+    align-items: center;
+}
+
+/* fin de los contenedores  */
+
+.footerLine {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border: none;
+    /* width: 100%; */
+    height: 1px;
+    background: linear-gradient(to right,
+            transparent,
+            rgba(255, 255, 255, 0.836),
+            transparent);
+}
+
+.footerLink {
+    color: #6B6B6C !important;
+    font-size: 10px !important;
+}
+
+.footerLink:hover {
+    color: #ffffffab !important;
+}
+
+/* animacion de las card */
+.containerCastingsCard {
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.containerCastingsCard:hover {
+    transform: translateY(-12px);
+}
+
+.imgCastingsCard {
+    position: relative;
+    display: inline-block;
+}
+
+.imgCastingsCard::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 98%;
+    height: 100%;
+    border-radius: 16px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, transparent 100%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.imgCastingsCard:hover::after {
+    opacity: 1;
+}
+
+/* fin de la animacion de las card */
+
+/* los botones  */
+
+.buttonAdmin {
+    font-family: system-ui;
+    background-color: #C10007;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.buttonAdmin:hover {
+    background-color: #c10006b6;
+}
+
+.buttonLanguage {
+    font-family: system-ui;
+    background-color: #424245;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.buttonLanguage:hover {
+    background-color: #424245b6;
+}
+
+.buttonPosicionesAbiertas {
+    font-weight: bold;
+    font-family: system-ui;
+    background-color: #380A0E;
+    border-radius: 50px;
+    border: 1px solid #E7000B;
+    color: #E7000B;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.buttonCastings {
+    font-family: system-ui;
+    background-color: #333333;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.buttonAplicarAhora {
+    color: #E7000B;
+    font-family: system-ui;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.arrowAnimated {
+    animation: slideArrow 1s ease-in-out infinite;
+}
+
+@keyframes slideArrow {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(5px);
+    }
+}
+
+.buttonContactanos {
+    font-weight: bold;
+    font-family: system-ui;
+    background-color: #E7000B;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    padding: 20px 48px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin: 4px 2px;
+    cursor: pointer;
+
+    box-shadow: 0 5px 11px rgba(255, 0, 0, 0.81);
+
+}
+
+.buttonContactanos:hover {
+    background-color: #E7000Bb6;
+    transform: scale(1.1);
+    transition: all 0.2s ease-in-out;
+}
+
+
+.footerIcon {
+    cursor: pointer;
+    height: 50px;
+    width: 50px;
+    padding: 11px;
+    border-radius: 50%;
+    color: white;
+    background-color: #222223;
+}
+
+.footerIcon:hover {
+    background-color: #222223b6;
+}
+
+/* fin de los botones */
